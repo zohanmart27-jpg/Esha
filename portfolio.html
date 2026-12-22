@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aap Ka Naam | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--ink:#122230;--muted:#4f6272;--accent:#1f4fd8;--block:#ffd84d;--line:#cfd9e1;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#101b25;--ink:#e8eff4;--muted:#a3b4c2;--accent:#8fb0ff;--block:#4a3f0d;--line:#2a3b49}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:900px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:20px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;margin-right:16px}
+a:hover{text-decoration:underline}
+header{padding-top:64px;padding-bottom:72px}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1;font-weight:800;background:var(--block);display:inline;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 8px}
+header p{font-size:1.25rem;max-width:36rem;margin:28px 0;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 24px;border-radius:6px;font-weight:600}
+section{padding-top:48px;padding-bottom:48px;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:20px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.skills li{border:2px solid var(--ink);padding:6px 16px;border-radius:30px}
+article{display:grid;grid-template-columns:1fr 2fr;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+article a{color:var(--accent);font-weight:600}
+@media (max-width:600px){article{grid-template-columns:1fr}}
+footer{padding-top:24px;padding-bottom:40px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav class="wrap">
+  <strong>Aap Ka Naam</strong>
+  <div><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="wrap">
+  <h1>Hi, I’m Aap Ka Naam</h1>
+  <p>I’m a web developer who builds simple, fast and mobile-friendly websites.</p>
+  <a class="btn" href="#projects">See my work</a>
+</header>
+
+<section class="wrap" id="about">
+  <h2>About me</h2>
+  <p>Write two or three lines here about yourself: your studies, your experience and the kind of work you want.</p>
+</section>
+
+<section class="wrap">
+  <h2>Skills</h2>
+  <ul class="skills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li></ul>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Projects</h2>
+  <article><h3>Project one</h3><div><p>What it does, what you built and which tools you used.</p><a href="#">View project one</a></div></article>
+  <article><h3>Project two</h3><div><p>What it does, what you built and which tools you used.</p><a href="#">View project two</a></div></article>
+  <article><h3>Project three</h3><div><p>What it does, what you built and which tools you used.</p><a href="#">View project three</a></div></article>
+</section>
+
+<section class="wrap" id="contact">
+  <h2>Contact me</h2>
+  <p>Have a project or a job for me? Send me an email.</p><br>
+  <a class="btn" href="mailto:yourname@example.com">Email me</a>
+</section>
+
+<footer class="wrap">© 2026 Aap Ka Naam</footer>
+
+</body>
+</html>
